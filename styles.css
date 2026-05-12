@@ -1,0 +1,38 @@
+html,body{width:100%;height:100%;margin:0;overflow:hidden;background:#111}
+#ui{position:fixed;left:10px;top:10px;color:#fff;font-family:Arial,Helvetica,sans-serif;z-index:5}
+#dayNight{background:rgba(0,0,0,0.4);padding:6px;border-radius:6px;margin-bottom:6px}
+#inventory{background:rgba(0,0,0,0.4);padding:6px;border-radius:6px;margin-bottom:6px}
+#buildBtn{padding:8px 10px;border-radius:6px;border:none;background:#2b8; color:#032}
+#hint{position:fixed;left:50%;transform:translateX(-50%);bottom:16px;color:#fff;background:rgba(0,0,0,0.4);padding:8px;border-radius:8px;font-family:Arial,Helvetica,sans-serif}
+canvas{display:block}
+
+/* Joystick */
+#joystick{position:fixed;left:16px;bottom:16px;width:140px;height:140px;touch-action:none;z-index:6}
+/* hide joystick when using touch-move controls */
+#joystick{display:none !important}
+#joystickBase{position:absolute;left:0;top:0;width:140px;height:140px;background:rgba(255,255,255,0.06);border-radius:50%}
+#joystickKnob{position:absolute;left:50%;top:50%;width:56px;height:56px;background:rgba(255,255,255,0.14);border-radius:50%;transform:translate(-50%,-50%);transition:transform 0.05s}
+
+/* UI additions */
+#health{background:rgba(0,0,0,0.4);padding:6px;border-radius:6px;margin-bottom:6px}
+
+/* Overlays for world-space UI (health bars) */
+#overlays{position:fixed;left:0;top:0;right:0;bottom:0;pointer-events:none;z-index:7}
+.hp-bar{position:absolute;transform-origin:left center;pointer-events:none}
+.hp-bg{width:80px;height:8px;background:rgba(0,0,0,0.6);border-radius:6px;overflow:hidden}
+.hp-fill{height:100%;background:linear-gradient(90deg,#8b5a2b,#ffd36b);width:100%}
+.hp-label{font-size:10px;color:#fff;text-align:center;margin-top:2px;text-shadow:0 1px 2px rgba(0,0,0,0.8)}
+
+/* Action button for mobile touch */
+#actionBtn{position:fixed;right:18px;bottom:18px;width:92px;height:92px;border-radius:50%;background:linear-gradient(180deg,#ff8a3d,#ff5a00);color:#fff;border:none;font-size:14px;z-index:8;box-shadow:0 6px 18px rgba(0,0,0,0.4);touch-action:manipulation}
+#actionBtn:active{transform:scale(0.98)}
+
+/* Make top UI buttons larger for touch */
+#ui button{font-size:14px;padding:8px 12px;margin-right:6px}
+
+/* Prevent scrolling on touch elements */
+html,body,button{touch-action:none}
+
+/* Interact button (contextual near resources) */
+#interactBtn{position:fixed;right:120px;bottom:26px;width:84px;height:60px;border-radius:10px;background:#2b7;border;color:#023;border:none;font-size:13px;z-index:8;box-shadow:0 6px 14px rgba(0,0,0,0.35)}
+#interactBtn:active{transform:scale(0.98)}

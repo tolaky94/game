@@ -1,0 +1,28 @@
+<!doctype html>
+<html lang="vi">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Three Survival - Mobile Demo</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div id="ui">
+    <div id="dayNight">Ngày</div>
+    <div id="inventory">Inventory: 0</div>
+    <div id="health">Máu: 100</div>
+    <button id="buildBtn">Xây</button>
+    <button id="campBtn">Lửa</button>
+    <button id="torchBtn">Đèn: ON</button>
+  </div>
+  <div id="hint">Chạm để di chuyển / giữ để đặt</div>
+  <div id="joystick">
+    <div id="joystickBase"></div>
+    <div id="joystickKnob"></div>
+  </div>
+  <div id="overlays"></div>
+  <button id="actionBtn">Hành Động</button>
+  <button id="interactBtn" style="display:none">Tương Tác</button>
+  <script type="module" src="src/main.js"></script>
+</body>
+</html>
